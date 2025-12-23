@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>YOLOv8 Araç Tespiti ve Sayımı</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            text-align: center;
+        }
+        video {
+            width: 80%;
+            max-width: 900px;
+            border: 3px solid #333;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        h1 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>YOLOv8 – Araç Tespiti ve Sayımı</h1>
+<p>Eğitilmiş model ile işlenmiş video</p>
+
+<video controls>
+    <source src="{{ url_for('static', filename='output_fixed.mp4') }}" type="video/mp4">
+    Tarayıcınız video etiketini desteklemiyor.
+</video>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.venv_ssd/
+venv/
+venv_ssd/
+venv_yolov5/
+
+# IDE
+.idea/
+.vscode/
+
+# Outputs
+runs/
+outputs/
+
+# Datasets
+datasets/
+tf_data/
+tf_models/
+
+# Model files
+*.pt
+*.onnx
+*.tar.gz
+
+# Media
+*.mp4
+*.avi
+
+# OS
+Thumbs.db
+.DS_Store
+
